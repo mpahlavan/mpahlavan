@@ -4,7 +4,7 @@ Software engineer in Stockholm with 6+ years across backend development (C#/.NET
 
 **What I've built**
 - [health-check-processor](https://github.com/mpahlavan/health-check-processor): turns raw monitoring pings into per-service uptime intervals and an outage report. Python CLI with tests, CI, Docker and written design decisions.
-- [KambiGrill](https://github.com/mpahlavan/KambiGrill): star-schema data warehouse, ETL design and analytical SQL for a restaurant's orders, customers and campaigns.
+- [restaurant-data-warehouse](https://github.com/mpahlavan/restaurant-data-warehouse): star-schema data warehouse, ETL design and analytical SQL for a restaurant's orders, customers and campaigns.
 - [VRP_Ambulance](https://github.com/mpahlavan/VRP_Ambulance): learned routing policy for ambulance dispatch in dynamic environments, evaluated against OR-Tools and LKH baselines (co-authored).
 
 **Stack:** C# · .NET Core · Python · SQL · PostgreSQL · MongoDB · RabbitMQ · Azure · Databricks/Spark · Docker · Kubernetes · CI/CD
